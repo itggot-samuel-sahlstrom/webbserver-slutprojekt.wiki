@@ -1,0 +1,1 @@
+Jag ska börja med att utgå från ett simpelt projekt där man ska kunna planera och anteckna olika saker man ska göra under dagen och veckan framöver. 
