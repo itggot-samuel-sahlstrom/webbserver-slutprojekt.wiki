@@ -1,1 +1,1 @@
-Jag ska börja med att utgå från ett simpelt projekt där man ska kunna planera och anteckna olika saker man ska göra under dagen och veckan framöver. 
+Min plan är att skapa ett simpelt forum som ska påminna artister om olika spelningar och den utrustning dem behöver. Man ska även kunna tipsa varandra och ställa frågor på forumet.
