@@ -1,1 +1,1 @@
-Min plan är att skapa ett simpelt forum som ska påminna artister om olika spelningar och den utrustning dem behöver. Man ska även kunna tipsa varandra och ställa frågor på forumet.
+Min plan är att skapa ett simpelt forum där an ska kunna ställa frågor och ge tips till varandra. Det ska finnas en inlog till hemsidan där man ska kunna skapa sitt egna account och använda det för att likea olika frågor och tips på forumet.
