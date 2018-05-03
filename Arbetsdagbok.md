@@ -12,5 +12,8 @@ Började på min inloggningsfunktion och tog lite hjälp av internet och persone
 2018-04-29
 Började kolla över post funktionen och hur den skulle fungera. Skapade en post_tip funktion och en liketips funktion som ska låta en användare att posta något och sedan likea den posten. Detta kommer att tillåta användaren att se de högst ratade frågorna och tipsen på hemsidan. Gjorde även en sak som sorterar de likeade postarna så att de högst likade posten kommer hösdt upp. Det va lite svårt att komma på hur like funktionen skulle fungera och hur det skulle vara uppbyggd.
 
-2018-04-01
+2018-05-01
 Detta är det sista gör jag vilket är finjusteringar av koden och även den sista designen av hemsidan. Jag vill att min design ska vara simpel och enkel att navigera.
+
+2018-05-03
+Den här sista lektionen gick åt att fixa buggar och småfel och skedde när man registrerade sig på hemsidan. Men nu fungerar allting som det ska. Det va lite svårt att förstå hur man skulle lösa buggarna då hemsidan fungera när man redan hade registrerat sig och loggade in direkt. Men eftersom man loggar in precis efter att man har registrerat sig fungerade inte några av funktionerna på hemsidan. Lyckades dock tillslut lösa det och nu fungerar hemsidan precis som den ska.
